@@ -1,5 +1,11 @@
+# Git ko bolo ki yeh files ignore kare
 *.h5
 asl_mediapipe_model.h5
 asl_alphabet_train/
 asl_data/
 archive (2).zip
+
+# Added to ignore utility folders (where images are stored)
+del/
+nothing/
+space/
