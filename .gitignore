@@ -1,0 +1,5 @@
+*.h5
+asl_mediapipe_model.h5
+asl_alphabet_train/
+asl_data/
+archive (2).zip
